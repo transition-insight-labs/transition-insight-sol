@@ -1,0 +1,278 @@
+{
+  "version": "1",
+  "generated": "2026-12-09T22:04:15.706Z",
+  "tier": "global",
+  "manifestDigest": "sha256:7ce8b4d6f1f3fd22d0992abbd375adb001fb3c86e8f6f1d1eb71a56ea5197e1a",
+  "identity": {
+    "canonical": "https://transition-insight.org",
+    "sns": "transition-insight.sol",
+    "solSite": "https://transition-insight.sol.site",
+    "ens": "ashitpatel.eth",
+    "solana": "6qr7vtip1h2wD7ktLZQYa7XvnJtjnLLeGFF8a6EPtLKT",
+    "did": "did:pkh:solana:6qr7vtip1h2wD7ktLZQYa7XvnJtjnLLeGFF8a6EPtLKT"
+  },
+  "summary": {
+    "totalOntologyFiles": 77,
+    "attestedFiles": 25,
+    "signedFiles": 25
+  },
+  "attested": [
+    {
+      "path": "ontology/governance/Canonical.md",
+      "stage": "published",
+      "title": "Canonical",
+      "author": null,
+      "publishedAt": "2026-07-25T00:00:00.000Z",
+      "slug": "canonical",
+      "series": "Regnum Dei",
+      "sha256": "sha256:26b493b5273d646f8a853798a172729fbf4756ce51cb4310d115168321bf29d8"
+    },
+    {
+      "path": "ontology/governance/Carta.md",
+      "stage": "published",
+      "title": "Carta",
+      "author": null,
+      "publishedAt": "2026-06-15T00:00:00.000Z",
+      "slug": "carta",
+      "series": "regnum-dei",
+      "sha256": "sha256:8cae69f2c90d070ede7f2294f70f258225747b63e6f76addab7ab4d10f9717a9"
+    },
+    {
+      "path": "ontology/governance/capital/midnights-children.md",
+      "stage": "published",
+      "title": "Midnight's Children",
+      "author": null,
+      "publishedAt": "2026-11-14T00:00:00.000Z",
+      "slug": "midnights-children",
+      "series": "E Pluribus Unum",
+      "sha256": "sha256:f4d6b2d171d1a91b9dcd073a289ca14b36d702129d602e198429a240ab53ed16"
+    },
+    {
+      "path": "ontology/governance/identity/DialSquare.md",
+      "stage": "published",
+      "title": "Dial Square",
+      "author": null,
+      "publishedAt": "2026-10-18T00:00:00.000Z",
+      "slug": "dial-square",
+      "series": "Dial Square",
+      "sha256": "sha256:de8f5318e3396439dc083c3e21ff50abc91abe8b9575b0e6073c5aa4491fd7b1"
+    },
+    {
+      "path": "ontology/governance/illumination/arete.md",
+      "stage": "published",
+      "title": "Areté",
+      "author": null,
+      "publishedAt": "2026-07-01T00:00:00.000Z",
+      "slug": "arete",
+      "series": "peridot",
+      "sha256": "sha256:3dc286cb19abbf9156fe6ffe1dec2f2c6748bfbf20ca2ff722dad538ce08af55"
+    },
+    {
+      "path": "ontology/governance/illumination/bias.md",
+      "stage": "published",
+      "title": "Bias",
+      "author": null,
+      "publishedAt": "2026-10-16T00:00:00.000Z",
+      "slug": "bias",
+      "series": "peridot",
+      "sha256": "sha256:6ea6deaf0cff29700d0d8218df37dfcfa4c05319ce1d3d6515994e2903682f0d"
+    },
+    {
+      "path": "ontology/governance/illumination/semper idem.md",
+      "stage": "published",
+      "title": "Semper Idem",
+      "author": null,
+      "publishedAt": "2026-09-01T00:00:00.000Z",
+      "slug": "semper-idem",
+      "series": "peridot",
+      "sha256": "sha256:c735ab3932b617edbfa1aa69aa74d95528f18c66aa2b50219fcd08b4be17741c"
+    },
+    {
+      "path": "ontology/governance/illumination/social-network.md",
+      "stage": "published",
+      "title": "The Social Network",
+      "author": null,
+      "publishedAt": "2026-07-25T00:00:00.000Z",
+      "slug": "social-network",
+      "series": "peridot",
+      "sha256": "sha256:30bffb85d67aed006803c36ef0235bd95e4559da4766aa66bc3b45deeb28a4ad"
+    },
+    {
+      "path": "ontology/governance/intelligence/deus-en-machina.md",
+      "stage": "published",
+      "title": "Deus En Machina",
+      "author": null,
+      "publishedAt": "2026-06-20T00:00:00.000Z",
+      "slug": "deus-en-machina",
+      "series": "sine-qua-non",
+      "sha256": "sha256:ad76c543686fb3211d1aaa5d86aebecb09b915cffeab1769211c670eb3a66f27"
+    },
+    {
+      "path": "ontology/governance/utility/argonaut-agentic.md",
+      "stage": "published",
+      "title": "Argonaut Agentic",
+      "author": null,
+      "publishedAt": "2026-10-11T00:00:00.000Z",
+      "slug": "argonaut-agentic",
+      "series": "Argonaut Agentic",
+      "sha256": "sha256:961f31c687f6dfe745ffa34bdef3cf3ddc295f3c2e0c496562c42a44d1486ca4"
+    },
+    {
+      "path": "ontology/governance/utility/hour-glass-redcurrant.md",
+      "stage": "published",
+      "title": "Our Glass Redcurrant",
+      "author": null,
+      "publishedAt": "2026-10-16T00:00:00.000Z",
+      "slug": "our-glass-redcurrant",
+      "series": "Argonaut Agentic",
+      "sha256": "sha256:c0f22fd74f6c5b0ed657db19bedf097572008dcdd92de9a3d993851c050f8e83"
+    },
+    {
+      "path": "ontology/me/about.md",
+      "stage": "published",
+      "title": "Ashit Milne",
+      "author": null,
+      "publishedAt": "2026-04-20T00:00:00.000Z",
+      "slug": "about",
+      "series": null,
+      "sha256": "sha256:e3ec07f61f0f056e30202b70063fcc07c37b0e03b52cbd751bfab9774ea90c57"
+    },
+    {
+      "path": "ontology/me/consultancy.md",
+      "stage": "published",
+      "title": "Connect",
+      "author": null,
+      "publishedAt": "2026-04-30T00:00:00.000Z",
+      "slug": "consultancy",
+      "series": null,
+      "sha256": "sha256:378e27d7695b318ecef35563c92ee924c10337127e5bec27da9df531936471ae"
+    },
+    {
+      "path": "ontology/me/origins.md",
+      "stage": "published",
+      "title": "Act I (Sow): अर्थ — Origins",
+      "author": null,
+      "publishedAt": "2026-04-27T00:00:00.000Z",
+      "slug": "origins",
+      "series": null,
+      "sha256": "sha256:3d35f9cff6be4630505c727b84247c46f606c9b2998ee10ef9b04f76ebf652a7"
+    },
+    {
+      "path": "ontology/me/praxis.md",
+      "stage": "published",
+      "title": "Act III (Mill): πρᾶξις — Praxis",
+      "author": null,
+      "publishedAt": "2026-07-11T00:00:00.000Z",
+      "slug": "praxis",
+      "series": null,
+      "sha256": "sha256:b45e4dc8f090502b5d430f2fceeeea126756a7b538b3a5b97781e853414acf49"
+    },
+    {
+      "path": "ontology/me/sku.md",
+      "stage": "published",
+      "title": "Summary",
+      "author": null,
+      "publishedAt": "2026-04-30T00:00:00.000Z",
+      "slug": "sku",
+      "series": null,
+      "sha256": "sha256:d130f21d1925e5ffa302699ac6e66dcc4d9a057e7e9407bbeca00e914abfc8ef"
+    },
+    {
+      "path": "ontology/me/trials-of-job.md",
+      "stage": "published",
+      "title": "Act II (Reap): 気 — Job",
+      "author": null,
+      "publishedAt": "2026-06-29T00:00:00.000Z",
+      "slug": "trials-of-job",
+      "series": null,
+      "sha256": "sha256:a95b8962361e277a0ce78d83757922944e70ccd6e051aad9a59885684f1d2bac"
+    },
+    {
+      "path": "ontology/narrative/audible/3am-eternal.md",
+      "stage": "published",
+      "title": "Soundtrack",
+      "author": null,
+      "publishedAt": "2026-09-16T00:00:00.000Z",
+      "slug": "3am-eternal",
+      "series": "3 AM Eternal",
+      "sha256": "sha256:67c519b6b601f42c89820dadfeb6c354c59667d52990d6cf52cbf3797cbe9ea2"
+    },
+    {
+      "path": "ontology/narrative/biography/ashit-milne.md",
+      "stage": "published",
+      "title": "One Step Beyond",
+      "author": null,
+      "publishedAt": "2026-07-01T00:00:00.000Z",
+      "slug": "ashit-milne",
+      "series": "The Times",
+      "sha256": "sha256:c4287865e74af4e0c3892dbb24c7ebde23dfbcbf2b04fbe1d02b9ed89ca76ab1"
+    },
+    {
+      "path": "ontology/narrative/biography/ashit-patel.md",
+      "stage": "published",
+      "title": "Macaulay's Boy",
+      "author": null,
+      "publishedAt": "2026-06-27T00:00:00.000Z",
+      "slug": "ashit-patel",
+      "series": "The Times",
+      "sha256": "sha256:ac543a6ee8c0fbcabafa1a63f3786c6fddc0f16cb9c1cce128bccbeebcf48da3"
+    },
+    {
+      "path": "ontology/narrative/biography/ronin.md",
+      "stage": "published",
+      "title": "Ronin",
+      "author": null,
+      "publishedAt": "2025-12-18T00:00:00.000Z",
+      "slug": "ronin",
+      "series": "The Times",
+      "sha256": "sha256:35cd1e842129da29e5fe005e92f5c60b11170777597d4c2a753d177f8b5b8900"
+    },
+    {
+      "path": "ontology/narrative/comment/Tenable.md",
+      "stage": "published",
+      "title": "The Tenable",
+      "author": null,
+      "publishedAt": "2026-07-06T00:00:00.000Z",
+      "slug": "tenable",
+      "series": "Polite Bureau",
+      "sha256": "sha256:16e01750aa886adcf9639b2d42fa2ff46c4dd03a361b34deb7f1716dbd3326dc"
+    },
+    {
+      "path": "ontology/narrative/comment/Transition.md",
+      "stage": "published",
+      "title": "The Transition",
+      "author": null,
+      "publishedAt": "2026-07-27T00:00:00.000Z",
+      "slug": "transition",
+      "series": "Polite Bureau",
+      "sha256": "sha256:9e2dfae3beb0a304f6bb8d6b135a067f495a2dbea21c0ea94308674b25986aa3"
+    },
+    {
+      "path": "ontology/narrative/comment/canada-at-war.md",
+      "stage": "published",
+      "title": "Tenuous",
+      "author": null,
+      "publishedAt": "2026-10-06T00:00:00.000Z",
+      "slug": "tenuous",
+      "series": "Polite Bureau",
+      "sha256": "sha256:ae9d20597419ec38094aa72577f12a4bb699c0cd39090f83442721eaaf9e20a4"
+    },
+    {
+      "path": "ontology/narrative/template/a-boat.md",
+      "stage": "published",
+      "title": "Your Own Site",
+      "author": null,
+      "publishedAt": "2026-10-25T00:00:00.000Z",
+      "slug": "own-site",
+      "series": "Your Own Site",
+      "sha256": "sha256:51b1e07a7e4ca5ed20936cf06f22b5ca05a05aa5973d928f3affeb038f3d9a19"
+    }
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "scheme": "transition-insight:attestation:v1",
+    "publicKey": "6qr7vtip1h2wD7ktLZQYa7XvnJtjnLLeGFF8a6EPtLKT",
+    "value": "3HpYcKvcy313coSkXdnkzAhR6LtxA48YvPHz6kkaBz3SDamCoGKu4nS12BeY3BhAGnTNkyEZUEKnJk8yxYeaxCse",
+    "signedAt": "2026-12-09T22:04:22.470Z"
+  }
+}
